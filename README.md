@@ -319,3 +319,10 @@ From raw data to meaningful insights — making restaurant analytics interactive
 
 
 
+
+## 🖥️ Dashboard Preview
+
+![Zomato Interactive Excel Dashboard] (Screenshot 2026-12-25 112855.png)
+
+
+
